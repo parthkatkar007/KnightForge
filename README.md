@@ -2,6 +2,8 @@
 
 **Professional Password Wordlist Generator**
 
+**The tool is made to run in linux but also works in windows**
+
 KnightForge is a desktop application for generating customized password wordlists from user-provided base strings, numbers, substitutions, symbols, case variations, placement rules, and password filters.
 
 Built with **Python** and **PySide6**, KnightForge provides a graphical interface for creating, previewing, filtering, saving, loading, and exporting generated password lists.
